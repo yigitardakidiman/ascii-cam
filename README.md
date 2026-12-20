@@ -1,74 +1,76 @@
-# ASCIIcam - Kameranızı ASCII Sanatına Dönüştürün
+# ASCIIcam - Turn Your Camera into ASCII Art
 
-Canlı kamera akışınızı ASCII karakterlerine dönüştüren interaktif bir web uygulaması.
+**English** · [Türkçe](README.tr.md)
 
-## 🚀 Başlamak
+An interactive web app that converts your live camera feed into ASCII characters.
 
-1. `index.html` dosyasını bir web tarayıcısında açın
-2. Kamera erişim izni verin
-3. Hazır! Canlı ASCII video akışını göreceksiniz
+## 🚀 Getting Started
 
-## 🎮 Kontroller
+1. Open `index.html` in a web browser
+2. Allow camera access
+3. Done! You'll see a live ASCII video feed
 
-### Panel Kontrolleri
-- **Parlaklık**: Video parlaklığını ayarlayın (-50 ~ +50, default: -30)
-- **Metin Rengi**: ASCII karakterlerinin rengini seçin (default: yeşil #00ff00)
-- **Arka Plan**: Arka plan rengini değiştirin (default: siyah #000000)
-- **Dışa Aktar Formatı**: Kaydetme formatını seçin (.txt, .jpg, .png)
-- **3s Zamanlayıcı**: Fotoğraf çekerken 3 saniye bekleme süresi ekle
-- **photo mode**: Fotoğraf modu (tek karesini yakala)
-- **movie mode**: Video modu (canlı akış)
+## 🎮 Controls
 
-### Klavye Kısayolları
-- **SPACE** - Fotoğraf çek
-- **S** - Dosya olarak kaydet
-- **R** - Tüm ayarları sıfırla
-- **M** - Mod değiştir (photo ↔ movie)
+### Panel Controls
+- **Brightness**: Adjust video brightness (-50 to +50, default: -30)
+- **Text Color**: Pick the color of the ASCII characters (default: green #00ff00)
+- **Background**: Change the background color (default: black #000000)
+- **Export Format**: Choose the save format (.txt, .jpg, .png)
+- **3s Timer**: Add a 3-second delay when taking a photo
+- **photo mode**: Photo mode (capture a single frame)
+- **movie mode**: Video mode (live feed)
 
-## ✨ Özellikler
+### Keyboard Shortcuts
+- **SPACE** - Take a photo
+- **S** - Save to file
+- **R** - Reset all settings
+- **M** - Switch mode (photo ↔ movie)
 
-✅ **Canlı Kamera Akışı** - Gerçek zamanlı ASCII dönüşümü
-✅ **Mirror Efekti** - Kamera görüntüsü yatay çevrilir
-✅ **Ayarlanabilir Parlaklık** - Video karşıtlığını optimize et
-✅ **Özelleştirilebilir Renkler** - Metin ve arka plan renkleri (default: yeşil yazı, siyah arka plan)
-✅ **Fotoğraf Modu** - Anlık kareleri yakala
-✅ **Video Modu** - Canlı akışı izle
-✅ **Çoklu Format Dışa Aktarma** - TXT, JPG, PNG formatlarında kaydet
-✅ **Zamanlayıcı Seçeneği** - Fotoğraf çekerken hazırlanma süresi
-✅ **Responsive Tasarım** - Tüm cihazlarda çalışır
-✅ **Detaylı ASCII Karakterler** - 16 farklı karakter ile yüksek tonlama derecesi
+## ✨ Features
 
-## 📋 Sistem Gereksinimleri
+✅ **Live Camera Feed** - Real-time ASCII conversion
+✅ **Mirror Effect** - The camera image is flipped horizontally
+✅ **Adjustable Brightness** - Tune the video contrast
+✅ **Custom Colors** - Text and background colors (default: green text, black background)
+✅ **Photo Mode** - Capture single frames
+✅ **Video Mode** - Watch the live feed
+✅ **Multi-Format Export** - Save as TXT, JPG or PNG
+✅ **Timer Option** - Time to get ready before a photo
+✅ **Responsive Design** - Works on all devices
+✅ **Detailed ASCII Characters** - 16 different characters for fine shading
 
-- Modern web tarayıcı (Chrome, Firefox, Safari, Edge)
-- Çalışan webcam/kamera
-- HTTPS bağlantısı (veya localhost)
+## 📋 Requirements
 
-## 🔒 Gizlilik
+- A modern web browser (Chrome, Firefox, Safari, Edge)
+- A working webcam/camera
+- An HTTPS connection (or localhost)
 
-- Tüm işlemler tarayıcınızda gerçekleşir
-- Hiçbir veri sunucuya gönderilmez
-- Kameranızı yalnızca siz kontrol edersiniz
+## 🔒 Privacy
 
-## 💡 İpuçları
+- All processing happens in your browser
+- No data is sent to a server
+- Only you control your camera
 
-1. **En iyi sonuçlar için**: İyi aydınlatılmış bir ortamda kullanın
-2. **Karakter ölçeğini ayarla**: Küçük değerler daha iyi detay verir
-3. **Parlaklığı deneyeyin**: Gölgeli alanlar için parlaklığı artırın
-4. **Video modu**: Gerçek zamanlı eğlence için
-5. **Fotoğraf modu**: Kaliteli kareleri kaydetmek için
+## 💡 Tips
 
-## 🛠️ Geliştirici Notları
+1. **For best results**: Use it in a well-lit room
+2. **Adjust the character scale**: Smaller values give more detail
+3. **Experiment with brightness**: Increase it for shadowy areas
+4. **Video mode**: For real-time fun
+5. **Photo mode**: For saving good-quality frames
 
-- **ASCII karakterler**: ` .,;:=|!/+*#%@█` (16 farklı karakter)
-- **Default parlaklık**: -30 (daha koyu görünüm)
-- **Default metin rengi**: Yeşil (#00ff00)
-- **Default arka plan**: Siyah (#000000)
-- **Mirror efekti**: Canvas'ın yatay çevrilmesi ile sağlanır
-- **Responsive tasarım**: Flex layout kullanılmıştır
-- **En boy oranı**: Kamera feed'in oranı korunur
-- **Tüm modern tarayıcılarda uyumludur
+## 🛠️ Developer Notes
+
+- **ASCII characters**: ` .,;:=|!/+*#%@█` (16 different characters)
+- **Default brightness**: -30 (darker look)
+- **Default text color**: Green (#00ff00)
+- **Default background**: Black (#000000)
+- **Mirror effect**: Done by flipping the canvas horizontally
+- **Responsive design**: Uses a flex layout
+- **Aspect ratio**: The camera feed's aspect ratio is preserved
+- **Works in all modern browsers**
 
 ---
 
-Eğlenceli ASCII'lemeler! 🎨
+Happy ASCII-ing! 🎨

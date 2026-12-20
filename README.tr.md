@@ -16,16 +16,13 @@ Canlı kamera akışınızı ASCII karakterlerine dönüştüren interaktif bir 
 - **Parlaklık**: Video parlaklığını ayarlayın (-50 ~ +50, varsayılan: -30)
 - **Metin Rengi**: ASCII karakterlerinin rengini seçin (varsayılan: yeşil #00ff00)
 - **Arka Plan**: Arka plan rengini değiştirin (varsayılan: siyah #000000)
-- **Dışa Aktar Formatı**: Kaydetme formatını seçin (.txt, .jpg, .png)
-- **3s Zamanlayıcı**: Fotoğraf çekerken 3 saniye bekleme süresi ekle
-- **photo mode**: Fotoğraf modu (tek karesini yakala)
-- **movie mode**: Video modu (canlı akış)
+- **Dışa Aktar**: O anki ASCII karesini .txt, .jpg veya .png olarak kaydedin
+- **Fotoğraf**: O anki kareyi 2 saniye dondurur, sonra canlı akışa döner
 
 ### Klavye Kısayolları
 - **SPACE** - Fotoğraf çek
-- **S** - Dosya olarak kaydet
-- **R** - Tüm ayarları sıfırla
-- **M** - Mod değiştir (photo ↔ movie)
+- **S** - .txt olarak kaydet
+- **R** - Parlaklığı 0'a sıfırla
 
 ## ✨ Özellikler
 
@@ -33,12 +30,10 @@ Canlı kamera akışınızı ASCII karakterlerine dönüştüren interaktif bir 
 ✅ **Ayna Efekti** - Kamera görüntüsü yatay çevrilir
 ✅ **Ayarlanabilir Parlaklık** - Video karşıtlığını optimize et
 ✅ **Özelleştirilebilir Renkler** - Metin ve arka plan renkleri (varsayılan: yeşil yazı, siyah arka plan)
-✅ **Fotoğraf Modu** - Anlık kareleri yakala
-✅ **Video Modu** - Canlı akışı izle
+✅ **Fotoğraf Çekme** - Tek bir kareyi dondur
 ✅ **Çoklu Format Dışa Aktarma** - TXT, JPG, PNG formatlarında kaydet
-✅ **Zamanlayıcı Seçeneği** - Fotoğraf çekerken hazırlanma süresi
+✅ **Otomatik Çözünürlük** - Karakter sayısı pencere boyutuna göre ayarlanır
 ✅ **Responsive Tasarım** - Tüm cihazlarda çalışır
-✅ **Detaylı ASCII Karakterler** - 16 farklı karakter ile yüksek tonlama derecesi
 
 ## 📋 Sistem Gereksinimleri
 
@@ -55,18 +50,18 @@ Canlı kamera akışınızı ASCII karakterlerine dönüştüren interaktif bir 
 ## 💡 İpuçları
 
 1. **En iyi sonuçlar için**: İyi aydınlatılmış bir ortamda kullanın
-2. **Karakter ölçeğini ayarla**: Küçük değerler daha iyi detay verir
+2. **Daha fazla detay**: Pencereyi büyütün, karakter ızgarası da onunla büyür
 3. **Parlaklığı deneyin**: Gölgeli alanlar için parlaklığı artırın
-4. **Video modu**: Gerçek zamanlı eğlence için
-5. **Fotoğraf modu**: Kaliteli kareleri kaydetmek için
+4. **Kare kaydetmek**: SPACE ile kareyi dondurun, sonra görsel olarak dışa aktarın
 
 ## 🛠️ Geliştirici Notları
 
-- **ASCII karakterler**: ` .,;:=|!/+*#%@█` (16 farklı karakter)
+- **ASCII karakterler**: ` .,;:=|!/+*#%@` ve ardından `a–z`, `A–Z`; açıktan koyuya sıralı (`ascii.js` içindeki `ASCII_CHARS`)
 - **Varsayılan parlaklık**: -30 (daha koyu görünüm)
 - **Varsayılan metin rengi**: Yeşil (#00ff00)
 - **Varsayılan arka plan**: Siyah (#000000)
 - **Ayna efekti**: Canvas'ın yatay çevrilmesi ile sağlanır
+- **Karakter ızgarası**: Açılışta ve pencere yeniden boyutlandırıldığında kapsayıcı boyutuna göre yeniden hesaplanır
 - **Responsive tasarım**: Flex layout kullanılmıştır
 - **En boy oranı**: Kamera görüntüsünün oranı korunur
 - **Tüm modern tarayıcılarla uyumludur**

@@ -16,16 +16,13 @@ An interactive web app that converts your live camera feed into ASCII characters
 - **Brightness**: Adjust video brightness (-50 to +50, default: -30)
 - **Text Color**: Pick the color of the ASCII characters (default: green #00ff00)
 - **Background**: Change the background color (default: black #000000)
-- **Export Format**: Choose the save format (.txt, .jpg, .png)
-- **3s Timer**: Add a 3-second delay when taking a photo
-- **photo mode**: Photo mode (capture a single frame)
-- **movie mode**: Video mode (live feed)
+- **Export**: Save the current ASCII frame as .txt, .jpg or .png
+- **Photo**: Freeze the current frame for 2 seconds, then return to the live feed
 
 ### Keyboard Shortcuts
 - **SPACE** - Take a photo
-- **S** - Save to file
-- **R** - Reset all settings
-- **M** - Switch mode (photo ↔ movie)
+- **S** - Save as .txt
+- **R** - Reset brightness to 0
 
 ## ✨ Features
 
@@ -33,12 +30,10 @@ An interactive web app that converts your live camera feed into ASCII characters
 ✅ **Mirror Effect** - The camera image is flipped horizontally
 ✅ **Adjustable Brightness** - Tune the video contrast
 ✅ **Custom Colors** - Text and background colors (default: green text, black background)
-✅ **Photo Mode** - Capture single frames
-✅ **Video Mode** - Watch the live feed
+✅ **Photo Capture** - Freeze a single frame
 ✅ **Multi-Format Export** - Save as TXT, JPG or PNG
-✅ **Timer Option** - Time to get ready before a photo
+✅ **Auto-Fit Resolution** - The number of characters adapts to the window size
 ✅ **Responsive Design** - Works on all devices
-✅ **Detailed ASCII Characters** - 16 different characters for fine shading
 
 ## 📋 Requirements
 
@@ -55,18 +50,18 @@ An interactive web app that converts your live camera feed into ASCII characters
 ## 💡 Tips
 
 1. **For best results**: Use it in a well-lit room
-2. **Adjust the character scale**: Smaller values give more detail
+2. **More detail**: Make the window larger; the character grid scales with it
 3. **Experiment with brightness**: Increase it for shadowy areas
-4. **Video mode**: For real-time fun
-5. **Photo mode**: For saving good-quality frames
+4. **Saving a frame**: Press SPACE to freeze it, then export it as an image
 
 ## 🛠️ Developer Notes
 
-- **ASCII characters**: ` .,;:=|!/+*#%@█` (16 different characters)
+- **ASCII characters**: ` .,;:=|!/+*#%@` followed by `a–z` and `A–Z`, ordered from light to dark (`ASCII_CHARS` in `ascii.js`)
 - **Default brightness**: -30 (darker look)
 - **Default text color**: Green (#00ff00)
 - **Default background**: Black (#000000)
 - **Mirror effect**: Done by flipping the canvas horizontally
+- **Character grid**: Recalculated from the container size on load and on window resize
 - **Responsive design**: Uses a flex layout
 - **Aspect ratio**: The camera feed's aspect ratio is preserved
 - **Works in all modern browsers**
